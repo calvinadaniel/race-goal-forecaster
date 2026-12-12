@@ -2,6 +2,22 @@
 
 All notable changes to Race Goal Forecaster are documented here.
 
+## [1.15.0] — 2026-12-11
+
+A night-start athletic look, and a forecast that uses your own Strava runs when that history is enough.
+
+**Live:** [https://race-goal-forecaster.vercel.app](https://race-goal-forecaster.vercel.app)
+
+### Look
+
+- Black field, heavy Archivo type, pill actions, and one go-lime for Pace, the main button, an on-track verdict, and the active tab
+- The TruePace name, the three verdicts, and the estimates disclaimer stay
+
+### Forecast
+
+- Onboarding syncs your Strava runs and asks for a typed race only when history is too thin: eight weeks of running and one race or marked workout
+- Strava stays the only Connect button. Each account's runs stay on that account
+
 ## [1.14.0] — 2026-09-22
 
 Crosswalk UI: after sign-in you land on today's session, with a dark editorial shell.
@@ -359,6 +375,7 @@ First public release of **Race Goal Forecaster** — a free Strava-connected app
 - Place data is not available from Strava; “races completed” means activities marked as race
 - Garmin / COROS / Apple Health are not connected yet (`ActivitySource` is ready for later)
 
+[1.15.0]: https://github.com/calvinadaniel/race-goal-forecaster/releases/tag/v1.15.0
 [1.14.0]: https://github.com/calvinadaniel/race-goal-forecaster/releases/tag/v1.14.0
 [1.13.0]: https://github.com/calvinadaniel/race-goal-forecaster/releases/tag/v1.13.0
 [1.12.0]: https://github.com/calvinadaniel/race-goal-forecaster/releases/tag/v1.12.0
