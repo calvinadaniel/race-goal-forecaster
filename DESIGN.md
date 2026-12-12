@@ -1,61 +1,61 @@
 ---
 name: TruePace
-description: Dark concrete, one signal, Atlas type.
+description: Black field, one go-lime, heavy grotesque.
 colors:
-  signal-red: "#ff5e56"
-  asphalt-slate: "#8aa4c2"
-  night-concrete: "#131417"
-  surface: "#1c1e22"
-  bone-ink: "#f2f1ee"
-  muted-ink: "rgba(242, 241, 238, 0.62)"
-  hairline: "rgba(242, 241, 238, 0.14)"
-  ink-on-signal: "#17181b"
-  muted-slab: "#24262b"
-  danger: "#ff7a72"
-  warn: "#dca045"
-  accent-soft: "rgba(255, 94, 86, 0.16)"
-  pine-soft: "rgba(138, 164, 194, 0.18)"
+  go-lime: "#c8f542"
+  ink-on-go: "#0a0a0a"
+  night: "#000000"
+  panel: "#141414"
+  day-idle: "#2a2a2a"
+  bone: "#ffffff"
+  muted: "#a3a3a3"
+  day-label: "#d4d4d4"
+  hairline: "rgba(255, 255, 255, 0.14)"
+  warn: "#f0b429"
+  danger: "#ff7a6e"
+  go-soft: "rgba(200, 245, 66, 0.16)"
 typography:
   display:
-    fontFamily: "Source Serif 4, ui-serif, Georgia, serif"
+    fontFamily: "Archivo, ui-sans-serif, system-ui, sans-serif"
     fontSize: "clamp(2.6rem, 7vw, 4.15rem)"
-    fontWeight: 700
-    lineHeight: 1.02
+    fontWeight: 800
+    lineHeight: 0.98
     letterSpacing: "-0.04em"
   headline:
-    fontFamily: "Source Serif 4, ui-serif, Georgia, serif"
+    fontFamily: "Archivo, ui-sans-serif, system-ui, sans-serif"
     fontSize: "clamp(1.85rem, 5vw, 2.6rem)"
-    fontWeight: 700
-    lineHeight: 1.1
-    letterSpacing: "-0.03em"
+    fontWeight: 800
+    lineHeight: 1.05
+    letterSpacing: "-0.04em"
   title:
-    fontFamily: "Source Sans 3, ui-sans-serif, system-ui, sans-serif"
+    fontFamily: "Archivo, ui-sans-serif, system-ui, sans-serif"
     fontSize: "1.15rem"
-    fontWeight: 650
+    fontWeight: 700
     lineHeight: 1.25
     letterSpacing: "-0.02em"
   body:
-    fontFamily: "Source Sans 3, ui-sans-serif, system-ui, sans-serif"
+    fontFamily: "Archivo, ui-sans-serif, system-ui, sans-serif"
     fontSize: "1rem"
     fontWeight: 400
     lineHeight: 1.5
     letterSpacing: "normal"
   label:
-    fontFamily: "Source Sans 3, ui-sans-serif, system-ui, sans-serif"
+    fontFamily: "Archivo, ui-sans-serif, system-ui, sans-serif"
     fontSize: "0.85rem"
-    fontWeight: 650
+    fontWeight: 700
     lineHeight: 1.3
-    letterSpacing: "normal"
-  mono:
-    fontFamily: "IBM Plex Mono, ui-monospace, monospace"
-    fontSize: "0.85rem"
-    fontWeight: 500
-    lineHeight: 1
-    letterSpacing: "normal"
+    letterSpacing: "-0.02em"
+  metric:
+    fontFamily: "Archivo, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "clamp(3.4rem, 14vw, 5.5rem)"
+    fontWeight: 800
+    lineHeight: 0.95
+    letterSpacing: "-0.045em"
+    fontFeature: "tabular-nums"
 rounded:
-  sm: "0.168rem"
-  md: "0.224rem"
-  lg: "0.28rem"
+  pill: "999px"
+  panel: "1.15rem"
+  preview: "1.5rem"
 spacing:
   xs: "0.35rem"
   sm: "0.75rem"
@@ -64,183 +64,171 @@ spacing:
   xl: "2.5rem"
 components:
   button-primary:
-    backgroundColor: "{colors.signal-red}"
-    textColor: "{colors.ink-on-signal}"
-    rounded: "{rounded.lg}"
-    padding: "0.75rem 1.1rem"
+    backgroundColor: "{colors.go-lime}"
+    textColor: "{colors.ink-on-go}"
+    rounded: "{rounded.pill}"
+    padding: "0.85rem 1.35rem"
     typography: "{typography.title}"
   button-primary-hover:
-    backgroundColor: "{colors.signal-red}"
-    textColor: "{colors.ink-on-signal}"
-    rounded: "{rounded.lg}"
-    padding: "0.75rem 1.1rem"
+    backgroundColor: "{colors.go-lime}"
+    textColor: "{colors.ink-on-go}"
+    rounded: "{rounded.pill}"
+    padding: "0.85rem 1.35rem"
   button-ghost:
     backgroundColor: "transparent"
-    textColor: "{colors.bone-ink}"
-    rounded: "{rounded.lg}"
-    padding: "0.75rem 1.1rem"
+    textColor: "{colors.bone}"
+    rounded: "{rounded.pill}"
+    padding: "0.85rem 1.35rem"
   card:
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.bone-ink}"
-    rounded: "{rounded.lg}"
+    backgroundColor: "{colors.panel}"
+    textColor: "{colors.bone}"
+    rounded: "{rounded.panel}"
     padding: "1.25rem"
   race-chip:
     backgroundColor: "transparent"
-    textColor: "{colors.bone-ink}"
-    rounded: "{rounded.lg}"
-    padding: "0.25rem 0.55rem"
+    textColor: "{colors.bone}"
+    rounded: "{rounded.pill}"
+    padding: "0.35rem 0.85rem"
     height: "2rem"
   input:
-    backgroundColor: "{colors.surface}"
-    textColor: "{colors.bone-ink}"
-    rounded: "{rounded.lg}"
-    padding: "0.65rem 0.75rem"
+    backgroundColor: "{colors.panel}"
+    textColor: "{colors.bone}"
+    rounded: "{rounded.pill}"
+    padding: "0.85rem 1rem"
 ---
 
 # Design System: TruePace
 
 ## Overview
 
-**Creative North Star: "The Dawn Crosswalk"**
+**Creative North Star: "The night start"**
 
-One hard signal cutting through quiet city concrete at first light. TruePace looks like municipal type on night asphalt: Source Serif 4 for the words that matter, Source Sans 3 for everything you operate, IBM Plex Mono for times and units. The world is dark-only. Surfaces sit a step above the ground as tonal slabs, not lifted cards. Sport shows up as **pace**, never as gym chrome.
+A phone in the dark, before the run. The screen is black. One number is huge. One lime pill is the thing you press. TruePace uses a single heavy grotesque (Archivo) for headlines, interface, and finish times. Panels sit one step off black. Actions are pills. The go-lime is rare: the wordmark's Pace, the primary action, the active tab, today's outline, and an on-track verdict.
 
-Density is editorial and phone-first. A screen is a few objects, not a dashboard of tiles. Most of the UI is Night Concrete, Surface, and Bone Ink. Signal Red is rare and structural: the wordmark's Pace, the active tab underline, mileage units, the primary action, quality and race focus. Asphalt Slate is the calm second voice — On track, long-run focus, the compass ring — never a second brand color fighting the red.
+This world is influenced by the athletic grammar of a run-club app: black field, giant metrics, pill controls. It is not a Nike product. No swoosh, no Nike type, no Nike copy.
 
-Confirmed visual rejections: light theme or a theme toggle; hover-lift; glass; sparkles; kicker pills; icon tiles; rounded-2xl SaaS softness; Outfit or Inter as identity type.
+Confirmed visual rejections: light theme or a theme toggle; serif display; a separate mono face for times; hard editorial corners; signal red as the brand lamp; hover-lift; glass; Nike marks.
 
 **Key Characteristics:**
-- Dark-only Crosswalk: Night Concrete ground, Surface slabs, Signal Red as the one lamp
-- Atlas split: serif display, sans UI, mono for clock values
-- Flat / tonal depth — 1px hairlines, almost no shadow
-- Signal objects: quiet slabs until the session, verdict, or primary CTA
-- Hard corners (`0.28rem`) and Urban Compass mark with True + red Pace
+- Black ground, white type, one go-lime
+- One grotesque, extra-bold, tight tracking
+- Giant tabular metrics
+- Pill actions and a pill tab for the active destination
+- Rounded panels, flat in the app, one soft shadow on the signed-out preview
 
 ## Colors
 
-A near-black concrete field, one coral-red lamp, and a cool slate that reads as wet curb at dawn — not a fitness rainbow.
+A black field and a start-line lime. Amber and coral exist only so a verdict can be at risk or unlikely.
 
 ### Primary
-- **Signal Red** (`signal-red`): The crossing lamp. Wordmark Pace, primary buttons, active nav underline / tab bar, mileage units, quality and race focus, today's plan-day outline. Rarity is the point.
+- **Go lime** (`go-lime`): The start lamp. Primary buttons, Pace in the wordmark, active mobile tab, today's plan outline, mileage units, on-track verdict, quality and race focus.
 
 ### Secondary
-- **Asphalt Slate** (`asphalt-slate`): The calm second voice. On-track verdict, long-run focus, compass ring, chart series. Never a competing brand accent and never used to "celebrate" a screen.
+- **Amber** (`warn`): At-risk verdict only.
+- **Hot coral** (`danger`): Unlikely verdict and form errors.
 
 ### Neutral
-- **Night Concrete** (`night-concrete`): Page ground, sticky header, tab bar. The field everything sits on.
-- **Surface** (`surface`): Cards, inputs, popovers — one tonal step up, same material.
-- **Muted slab** (`muted-slab`): Recessed wells, week-day cells, hover fills.
-- **Bone Ink** (`bone-ink`): Primary text and selected wayfinding.
-- **Muted Ink** (`muted-ink`): Secondary copy, inactive nav, dates.
-- **Hairline** (`hairline`): The only divider. 1px borders, header and tab-bar rules.
-- **Ink on Signal** (`ink-on-signal`): Text and icons on Signal Red.
+- **Night** (`night`): Page ground, sticky header, tab bar.
+- **Panel** (`panel`): Cards, inputs, popovers.
+- **Day idle** (`day-idle`): Unselected day dots on the landing preview.
+- **Bone** (`bone`): Primary text. Also the fill of a completed day dot.
+- **Muted** (`muted`): Secondary copy.
+- **Day label** (`day-label`): Letters on idle day dots, so they stay readable on `day-idle`.
+- **Hairline** (`hairline`): 1px borders and rules.
+- **Ink on go** (`ink-on-go`): Text and icons on go-lime.
 
 ### Named Rules
-**The One Signal Rule.** Signal Red occupies a small fraction of any screen. If a layout needs a second loud color, the layout is wrong.
+**The One Lamp Rule.** Go-lime is the only brand color. If a layout needs a second loud hue, the layout is wrong. Amber and coral are verdict states, not decoration.
 
-**The Verdict Color Rule.** On track uses Asphalt Slate. At risk and Unlikely use Signal Red (Unlikely may use `danger`, a slightly hotter sibling — not green, not a traffic-light trio of equal weight). Do not color-code the word "track" as a brand.
+**The Verdict Color Rule.** On track is go-lime. At risk is amber. Unlikely is hot coral. Do not paint the word "track" as a brand.
 
 ## Typography
 
-**Display Font:** Source Serif 4 (Georgia, ui-serif)
-**Body Font:** Source Sans 3 (system-ui, ui-sans-serif)
-**Label/Mono Font:** IBM Plex Mono (ui-monospace)
+**Display Font:** Archivo (ui-sans-serif)
+**Body Font:** Archivo (ui-sans-serif)
 
-**Character:** Atlas is a newspaper-on-concrete pairing. The serif is compressed and optical, used only for display, headlines, and verdicts. The sans is the operating voice. Mono is reserved for values a runner would read off a clock.
+**Character:** One athletic grotesque. Headlines and metrics are extra-bold and tight. Body stays regular. Times use the same face with tabular figures.
 
 ### Hierarchy
-- **Display** (700, `clamp(2.6rem, 7vw, 4.15rem)`, line-height 1.02): Landing title and the Forecast verdict word. Optical sizing on.
-- **Headline** (700, `clamp(1.85rem, 5vw, 2.6rem)`, line-height 1.1): Today's session title, goal and onboarding titles, Today status verdict (slightly smaller at `1.35rem` when it sits as a status line).
-- **Title** (650, `1.15rem`, letter-spacing `-0.02em`): Section titles, primary button labels.
-- **Body** (400, `1rem`–`1.05rem`, line-height 1.5): Coaching copy and leads. Cap line length around 32–38rem / ~36–65ch.
-- **Label** (650, `0.85rem`): Field labels, page titles in the muted register (`0.95rem`), focus tags.
-- **Mono** (500, `0.75rem`–`0.85rem`): Mileage units, landing step numbers, clock-like fragments. Tabular nums on large mileage and times (`font-variant-numeric: tabular-nums`).
+- **Display** (800, `clamp(2.6rem, 7vw, 4.15rem)`, line-height 0.98): Landing title.
+- **Headline** (800, `clamp(1.85rem, 5vw, 2.6rem)`): Session title, goal and onboarding titles.
+- **Metric** (800, `clamp(3.4rem, 14vw, 5.5rem)`, tabular nums): Today's mileage and the landing preview finish time. Cap at 5.5rem.
+- **Title** (700, `1.15rem`): Section titles and primary button labels.
+- **Body** (400, `1rem`, line-height 1.5): Leads and coaching copy. Measure around 36–65ch.
+- **Label** (700, `0.85rem`): Field labels, focus tags, race chip.
 
 ### Named Rules
-**The Atlas Split Rule.** Serif never runs body copy. Sans never carries the verdict word. Mono never becomes a display face.
-
-**The No-Eyebrow Rule.** No uppercase kicker labels above titles. Hierarchy is size, weight, and color — not a pill.
+**The One Face Rule.** Do not introduce a serif or a mono for "data." Tabular nums on Archivo are the clock.
 
 ## Layout
 
-Phone-first column on Night Concrete. The content measure is `min(1080px, calc(100% - 2rem))` centered. App pages pad `1rem` top and `1.75rem` bottom; landing hero is looser (`2.5rem` / `3.5rem` at `800px`).
+Phone-first column on black. Content measure is `min(1080px, calc(100% - 2rem))`. App pages pad `1rem` top. Landing hero is looser.
 
-Primary app chrome is a sticky header (logo, race chip, avatar) plus three destinations: Today, Plan, Forecast. Below `860px` those destinations are a sticky three-column tab bar with a top Signal Red rule on the active tab; at `860px` and up they become centered header text links with a 2px Signal Red underline. Goal and profile stay in the header, never in the tab set.
+Primary chrome is a sticky header (logo, race chip, avatar) and three destinations: Today, Plan, Forecast. Below `860px` they are a bottom tab bar; the active tab is a go-lime pill. At `860px` and up they are centered header links, active in go-lime.
 
-Rhythm is tight and repeating: `0.35rem` micro gaps, `0.75rem` intra-card, `1.25rem` card padding, `1.75rem` section breaks. Forms collapse to one column until `720px`. Landing splits hero and three steps at `800px`. Sticky plan days and week chrome use `scroll-margin-top: 4.75rem` so they clear the header.
-
-KPI and scenario tiles are `auto-fit` grids with a `180px` / `160px` minimum — not a fixed dashboard.
+Today's mileage is the largest object on that screen. The verdict sits under the session, not in a tile grid.
 
 ## Elevation & Depth
 
-This system is flat and tonal. Depth is Night Concrete vs Surface vs a 1px Hairline. App chrome, cards, and headers do not cast shadows.
+Flat and tonal. Depth is Night versus Panel versus a 1px hairline. In-app cards do not cast shadows.
 
 ### Shadow Vocabulary
-- **Proof object** (`box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35)`): The signed-out landing forecast board only. Do not copy onto in-app cards.
+- **Preview lift** (`box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55)`): The signed-out forecast panel only.
 
 ### Named Rules
-**The Flat Concrete Rule.** Surfaces are flat at rest. No hover-lift, no ambient card shadow, no glass. If something needs to feel current, use a 2px Signal Red outline with 2px offset (today's plan day, avatar focus), not a drop shadow.
+**The Flat Run Rule.** App surfaces are flat. The preview panel is the only lifted object. Pressing a primary pill scales it to 0.98. That is the only motion.
 
 ## Shapes
 
-Hard editorial rectangles. The system radius is `0.28rem` (with Tailwind steps `sm`/`md` as fractions of that). Corners are felt as almost-square, not soft product UI.
-
-Borders are 1px Hairline, not rings (Surface cards explicitly drop the library ring). Avatars are the only circles (`999px`). Progress wells may go fully round; they are utility, not the form language.
-
-Today's session is the largest object on its screen: a huge tabular mileage figure plus a serif title, not a card gallery. Plan days are the same slab as other cards, distinguished by border color (quality/race Signal Red, long Asphalt Slate, rest slightly faded) rather than new geometry.
+Pills for actions, chips, inputs, day dots, and the active tab. Panels use `1.15rem`. The landing preview uses `1.5rem`. Avatars stay circles.
 
 ## Components
 
-Signal objects: most things are quiet slabs; only the session, the verdict, and the primary CTA take the lamp.
+Signal objects: the session number, the verdict, and the primary pill. Everything else is quiet.
 
 ### Buttons
-- **Shape:** Hard rectangle (`0.28rem`), `0.75rem 1.1rem`, sans 650, letter-spacing `-0.01em`. Transition `0.15s` on background, color, and border — no movement on the box.
-- **Primary:** Signal Red fill, Ink on Signal text. Hover: `filter: brightness(1.05)` only.
-- **Ghost:** Transparent, Hairline border, Bone Ink. Hover: border and text shift to Signal Red.
-- **Focus:** `2px` Signal Red outline, `2px` offset (or the ring token at `rgba(255, 94, 86, 0.5)` on library controls).
-- Library `Button` exists for sheets and dense chrome; branded actions in the product use the `.btn` pair above, not tiny `h-8` pills.
+- **Shape:** Pill (`999px`), padding `0.85rem 1.35rem`, weight 700.
+- **Primary:** Go-lime fill, ink-on-go text. Press: `scale(0.98)`. Focus: 2px go-lime outline, 3px offset.
+- **Ghost:** Transparent, hairline border, bone text. Hover shifts border and text toward go-lime.
 
 ### Chips
-- **Race chip:** Hairline rectangle in the header. Distance in Bone Ink, date in Muted Ink with tabular nums. Hover tints the border toward Signal Red. Not a filled pill.
-- **Focus tags:** No border, no fill. Muted Ink by default; Signal Red for quality/race; Asphalt Slate for long. Weight 650, `0.85rem`.
+- **Race chip:** Hairline pill. Distance in bone, date in muted, tabular nums.
+- **Focus tags:** No fill. Muted by default. Go-lime for quality and race. Bone for long.
 
 ### Cards / Containers
-- **Corner Style:** System radius (`0.28rem`)
-- **Background:** Surface on Night Concrete
-- **Shadow Strategy:** None in the app (see Elevation)
-- **Border:** 1px Hairline
-- **Internal Padding:** `1.25rem` default; plan days `py-5` / `px-5`
-- Surface cards override the library card's ring and shadow. Do not reintroduce `ring-1` or `rounded-xl` as the look.
+- **Corner Style:** `1.15rem` (`1.5rem` on the landing preview)
+- **Background:** Panel on Night
+- **Shadow Strategy:** None in the app
+- **Border:** 1px hairline
+- **Internal Padding:** `1.25rem`
 
 ### Inputs / Fields
-- **Style:** Surface fill, 1px Hairline, radius ~`0.3rem`, padding `0.65rem 0.75rem`, Bone Ink, inherited sans.
-- **Focus:** Caret is Signal Red; focus ring uses the Signal Red ring token.
-- **Error:** `danger` text (`.form-error`). No colored glow fields.
+- **Style:** Panel fill, 1px hairline, pill, padding `0.85rem 1rem`.
+- **Focus:** Caret and ring are go-lime.
+- **Error:** Hot coral text.
 
 ### Navigation
-- **Header:** Sticky Night Concrete, 1px Hairline bottom, `0.9rem` vertical padding. Brand mark `2.2rem` (`1.9rem` under `420px`). Wordmark: True in Bone Ink, Pace in Signal Red, 700, `1.15rem`.
-- **Desktop (`860px+`):** Centered text links, `0.95rem` / 650. Inactive Muted Ink; active Bone Ink plus 2px Signal Red underline.
-- **Mobile:** Three equal tabs, `0.78rem` / 650, 2px Signal Red rule on the active tab's top edge. Safe-area padding on the bottom.
+- **Header:** Sticky Night, 1px hairline. Wordmark: True in bone, Pace in go-lime, weight 800.
+- **Desktop:** Centered links. Inactive muted. Active go-lime, no underline.
+- **Mobile:** Three tabs. Active tab is a go-lime pill with ink-on-go text.
 
 ### Today mileage (signature)
-Huge tabular sans number (`clamp(3rem, 9vw, 4.4rem)`, 700, tracking `-0.04em`) with a mono Signal Red unit. Session title sits under it in display serif. Status is a hairline-separated line: serif verdict + muted projected/goal times. This is the home object — not a KPI row.
+Giant tabular figure, go-lime unit, session title under it. Verdict word uses the verdict colors. This is the home object.
 
 ### Plan day (signature)
-Same slab as other cards. Mileage is a large tabular figure; unit is mono Signal Red. Today is a 2px Signal Red outline, not a fill. Quality/race/long speak through border color only.
+Same panel as other cards. Mileage is a large tabular figure with a go-lime unit. Today is a 2px go-lime outline. Quality and race use a go-lime border. Long uses a stronger white border.
 
 ## Do's and Don'ts
 
 ### Do:
-- **Do** keep the field dark-only: Night Concrete ground, Surface slabs, Hairline borders.
-- **Do** spend Signal Red on the lamp jobs listed under Colors — then stop.
-- **Do** set finish times, mileages, and units in IBM Plex Mono or tabular-nums sans, never in display serif.
-- **Do** use the Urban Compass mark and True + Pace wordmark as drawn: red needle, slate ring, red Pace.
-- **Do** treat shadcn primitives as scaffolding; brand through `.btn`, Surface cards, and the globals type/color tokens.
+- **Do** keep the field black and the lamp to go-lime.
+- **Do** set headlines, buttons, and finish times in Archivo. Use tabular nums on large figures.
+- **Do** use pills for actions, the race chip, inputs, and the active mobile tab.
+- **Do** keep the compass mark: white ring, go-lime needle, on black.
 
 ### Don't:
-- **Don't** add a light theme, sun/moon toggle, or off-white marketing canvas.
-- **Don't** hover-lift, glass, gradient mesh, sparkles, kicker pills, or icon tiles.
-- **Don't** use Outfit, Inter, or a geometric sans as identity type.
-- **Don't** spread the landing preview's drop shadow into app chrome.
-- **Don't** brand the word "track," invent testimonials, or treat the landing preview times as a customer result.
-- **Don't** let library `rounded-xl` / `rounded-4xl` badges become the default silhouette.
+- **Don't** add a light theme or a theme toggle.
+- **Don't** use a serif, a mono costume, or signal red as the brand color.
+- **Don't** copy Nike's swoosh, wordmark, type, or slogans.
+- **Don't** hover-lift, glass, or spread the preview shadow into the app.
+- **Don't** brand the word "track," or invent testimonials.

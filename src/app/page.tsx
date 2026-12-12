@@ -96,7 +96,10 @@ export default async function Home({
           </li>
           <li>
             <h2 className="display">Set the race</h2>
-            <p>Distance, target time, race date, and a recent race baseline.</p>
+            <p>
+              Distance, target time, race date, and posture. A typed race is
+              only required when synced history is too thin to forecast.
+            </p>
           </li>
           <li>
             <h2 className="display">Get the verdict</h2>

@@ -97,7 +97,7 @@ export default function ProfilePage() {
               <>
                 <CardTitle className="display text-xl">No baseline yet</CardTitle>
                 <CardDescription className="m-0 text-base leading-relaxed">
-                  Add a recent race so the forecast has something to project from.
+                  Optional when synced runs already pass the history gate. Add a recent race if the forecast says history is too thin.
                 </CardDescription>
               </>
             )}
@@ -105,8 +105,8 @@ export default function ProfilePage() {
           <CardContent className="space-y-3">
             {baseline ? (
               <p className="muted m-0 text-sm leading-relaxed">
-                Recorded {baseline.date}. This anchors your forecast until
-                activity sync is available.
+                Recorded {baseline.date}. Used when synced history is too thin
+                to forecast on its own.
               </p>
             ) : null}
             <Button asChild>

@@ -95,7 +95,7 @@ Estimates only — not coaching or medical advice.
 ## Product notes
 
 - Primary sign-in is Google; Strava is an optional connection for activity sync.
-- Cold start: a manual baseline race is required at onboarding; Strava history deepens the forecast when linked.
+- Cold start: onboarding syncs the signed-in runner's Strava history and asks for a typed race only when that history is too thin to forecast.
 - Legacy static dashboard + Python scripts remain under `index.html`, `css/`, `js/`, `data/`, `scripts/` as reference only.
 
 ## Disclaimer

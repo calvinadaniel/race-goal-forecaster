@@ -1,21 +1,13 @@
-# Direction approved
+# Direction approved — Palette + logo
 
-**Winner:** Direction 3 — Runna Clarity (landing)  
-**Nav winner:** Direction B — Bottom tabs  
-**Chosen by:** user  
-**Date:** 2026-07-23
+## Palette (user choice: mix)
+- Accent: C signal red `#ff5e56` (dark)
+- Secondary: B asphalt slate `#8aa4c2`
+- Shape: C editorial / hard
+- **Dark only** (light theme removed; no theme toggle)
 
-## Landing
-- Light sand canvas, rounded coaching cards, week strip, verdict-first hierarchy.
-- Fonts: Package C — Bricolage Grotesque + Manrope + IBM Plex Mono
-
-## App navigation (user: “B”)
-- Bottom tab bar: Training / Forecast / Profile (Home removed)
-- Icons + labels; active state in terracotta
-- Edit goal in header (not a tab)
-- `/app` redirects to `/app/forecast`
-
-## Carry into production
-- Sand `#F7F3EB` / surface `#EFE8DC` / pine `#1C2A22` / terracotta `#C45C26`
-- Shared `AppShell` with sticky header + bottom tabbar
-- Routes: `/app` (home), `/app/training`, `/app/forecast`, `/app/profile`, `/app/goal` (edit)
+## Logo (user choice: Urban Compass — final)
+- Initially picked Ascending Route, then switched to **Urban Compass**
+- Mark: street-grid compass with signal-red needle on asphalt-slate ring
+- Files: `public/logo-mark.svg`, `src/app/icon.svg` (favicon), inline SVG in `BrandLogo`
+- Rejected: Ascending Route (2), Signal Bars (3)

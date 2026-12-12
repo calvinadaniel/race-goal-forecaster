@@ -17,19 +17,19 @@ function LogoMark({ className }: { className?: string }) {
           <circle cx="32" cy="32" r="25" />
         </clipPath>
       </defs>
-      <circle cx="32" cy="32" r="25" fill="#1c1e22" />
+      <circle cx="32" cy="32" r="25" fill="#141414" />
       <g
         clipPath="url(#brand-compass-clip)"
-        stroke="#8aa4c2"
+        stroke="#ffffff"
         strokeWidth="1.6"
-        opacity=".42"
+        opacity=".28"
       >
         <path d="M8 23h48M8 41h48M23 8v48M41 8v48" />
       </g>
-      <circle cx="32" cy="32" r="25" fill="none" stroke="#8aa4c2" strokeWidth="4.5" />
-      <path d="M47 17 36.2 36.2 17 47 27.8 27.8Z" fill="#d8443d" />
-      <path d="M47 17 27.8 27.8 17 47 36.2 36.2Z" fill="#ff5e56" />
-      <circle cx="32" cy="32" r="3.6" fill="#131417" stroke="#8aa4c2" strokeWidth="1.6" />
+      <circle cx="32" cy="32" r="25" fill="none" stroke="#ffffff" strokeWidth="4.5" opacity=".85" />
+      <path d="M47 17 36.2 36.2 17 47 27.8 27.8Z" fill="#8fb82a" />
+      <path d="M47 17 27.8 27.8 17 47 36.2 36.2Z" fill="#c8f542" />
+      <circle cx="32" cy="32" r="3.6" fill="#000000" stroke="#ffffff" strokeWidth="1.6" />
     </svg>
   );
 }

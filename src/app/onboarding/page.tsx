@@ -21,6 +21,7 @@ export default function OnboardingPage() {
   const [baselineTime, setBaselineTime] = useState("1:43:24");
   const [baselineDate, setBaselineDate] = useState("");
   const [ready, setReady] = useState(false);
+  const [historyOk, setHistoryOk] = useState<boolean | null>(null);
 
   useEffect(() => {
     let cancelled = false;
@@ -35,8 +36,34 @@ export default function OnboardingPage() {
           return;
         }
         setReady(true);
+        setSyncNote("Checking your Strava history…");
+        const sync = await fetch("/api/strava/sync", { method: "POST" });
+        const syncData = await sync.json().catch(() => ({}));
+        if (cancelled) return;
+        const enough = syncData.historyOk === true;
+        setHistoryOk(enough);
+        if (syncData.skipped) {
+          setSyncNote(
+            syncData.message ||
+              "No Strava linked — add a recent race to forecast.",
+          );
+        } else if (sync.ok) {
+          setSyncNote(
+            enough
+              ? `Synced ${syncData.synced ?? 0} runs. That history is enough to forecast.`
+              : `Synced ${syncData.synced ?? 0} runs. Add a recent race to forecast.`,
+          );
+        } else {
+          setSyncNote(
+            syncData.message ||
+              "Strava sync unavailable — add a recent race to forecast.",
+          );
+        }
       } catch {
-        if (!cancelled) setReady(true);
+        if (!cancelled) {
+          setReady(true);
+          setHistoryOk(false);
+        }
       }
     })();
     return () => {
@@ -49,36 +76,22 @@ export default function OnboardingPage() {
     setBusy(true);
     setError(null);
     try {
-      setSyncNote("Checking for Strava…");
-      const sync = await fetch("/api/strava/sync", { method: "POST" });
-      const syncData = await sync.json().catch(() => ({}));
-      if (syncData.skipped) {
-        setSyncNote(
-          syncData.message ||
-            "No Strava linked — forecast will use your baseline.",
-        );
-      } else if (sync.ok) {
-        setSyncNote(`Synced ${syncData.synced ?? 0} runs.`);
-      } else {
-        setSyncNote(
-          syncData.message ||
-            "Strava sync unavailable — continuing with baseline.",
-        );
-      }
-
       const targetTimeSec = parseDuration(targetTime);
       if (!targetTimeSec) throw new Error("Invalid target time (use H:MM:SS or M:SS)");
       if (!raceDate) throw new Error("Race date is required");
 
-      const timeSec = parseDuration(baselineTime);
-      if (!timeSec || !baselineDate) {
-        throw new Error("A recent race baseline (time + date) is required");
+      let manualBaseline = null;
+      if (!historyOk) {
+        const timeSec = parseDuration(baselineTime);
+        if (!timeSec || !baselineDate) {
+          throw new Error("A recent race (time + date) is required until history is enough");
+        }
+        manualBaseline = {
+          distanceKey: baselineDistance,
+          timeSec,
+          date: baselineDate,
+        };
       }
-      const manualBaseline = {
-        distanceKey: baselineDistance,
-        timeSec,
-        date: baselineDate,
-      };
 
       const goalRes = await fetch("/api/goal", {
         method: "PUT",
@@ -118,8 +131,11 @@ export default function OnboardingPage() {
         Set your race goal
       </h1>
       <p className="muted onboarding__lead">
-        Add a recent race or time trial as your baseline so we can forecast.
-        Connect Strava anytime from Profile for synced history.
+        {historyOk
+          ? "Your Strava runs are enough to forecast. Set the race."
+          : historyOk === false
+            ? "Synced history is too thin. Add one recent race or time trial, then set the race. Connect Strava from Profile if you have not yet."
+            : "Checking your Strava history…"}
       </p>
 
       <form className="card form-grid" onSubmit={onSubmit}>
@@ -169,11 +185,12 @@ export default function OnboardingPage() {
           </label>
         </div>
 
+        {historyOk === false && (
         <div>
-          <h2 className="section-title">Required baseline</h2>
+          <h2 className="section-title">Recent race</h2>
           <div className="form-grid two">
             <label>
-              Baseline distance
+              Race distance
               <select
                 value={baselineDistance}
                 onChange={(e) => setBaselineDistance(e.target.value)}
@@ -187,7 +204,7 @@ export default function OnboardingPage() {
               </select>
             </label>
             <label>
-              Baseline finish time
+              Finish time
               <input
                 value={baselineTime}
                 onChange={(e) => setBaselineTime(e.target.value)}
@@ -196,7 +213,7 @@ export default function OnboardingPage() {
               />
             </label>
             <label>
-              Baseline date
+              Race date
               <input
                 type="date"
                 value={baselineDate}
@@ -206,6 +223,7 @@ export default function OnboardingPage() {
             </label>
           </div>
         </div>
+        )}
 
         {error && (
           <p style={{ color: "var(--danger)", margin: 0 }} role="alert">
@@ -218,7 +236,7 @@ export default function OnboardingPage() {
           </p>
         )}
 
-        <button className="btn btn-primary" type="submit" disabled={busy}>
+        <button className="btn btn-primary" type="submit" disabled={busy || historyOk === null}>
           {busy ? "Working…" : "Save goal & forecast"}
         </button>
       </form>

@@ -74,8 +74,9 @@ export default function TodayPage() {
         <div className="today-empty">
           <h1 className="display today-title">Set the race to unlock today.</h1>
           <p className="muted max-w-md leading-relaxed">
-            Add a goal and a recent baseline. Then this screen shows the session
-            you owe and whether the finish is still honest.
+            Set a race goal. If your Strava history is too thin, add a recent
+            race. Then this screen shows the session you owe and whether the
+            finish is still honest.
           </p>
           <Link href="/app/goal" className="btn btn-primary">
             Set goal
